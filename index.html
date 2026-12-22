@@ -1,0 +1,38 @@
+---
+layout: meeting
+section: home
+title: 会议记录自动归档
+description: meeting-archive 将腾讯会议转写稿按月归档到指定的 Google 云端硬盘文件夹，并核对是否有遗漏。
+---
+<section class="hero" aria-labelledby="intro">
+  <div>
+    <p class="tag">meeting-archive &nbsp; / &nbsp; 个人归档工具</p>
+    <h1 id="intro">把会议转写稿<br>按月收进云端硬盘</h1>
+    <p>在自己的电脑上运行 meeting-archive，将新增的腾讯会议文字稿保存到指定的 Google Drive 文件夹，方便会后查找和整理待办。</p>
+    <a class="primary" href="https://heavenford.github.io/privacy/">阅读隐私政策 <span aria-hidden="true">→</span></a>
+  </div>
+  <svg class="art" viewBox="0 0 430 330" aria-hidden="true" fill="none">
+    <circle cx="217" cy="162" r="152" fill="#e5efe9"/>
+    <path d="M57 231V95a14 14 0 0 1 14-14h85q7 0 13 6l18 18h156a16 16 0 0 1 16 16v135H79q-22 0-22-25Z" fill="#115e55"/>
+    <g transform="rotate(-9 212 164)">
+      <rect x="103" y="52" width="174" height="188" rx="9" fill="#c6e1d7" stroke="#73a69a" stroke-width="2"/>
+      <path d="M122 76h67m-67 12h101" stroke="#73a69a" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g transform="rotate(5 240 152)">
+      <rect x="148" y="37" width="171" height="195" rx="9" fill="#fffdf6" stroke="#174f4c" stroke-width="2"/>
+      <path d="M170 64h55" stroke="#183d42" stroke-width="7" stroke-linecap="round"/>
+      <path d="M170 85h124m-124 13h82m-82 52h115m-115 13h88" stroke="#b5cdc6" stroke-width="4" stroke-linecap="round"/>
+      <path d="M171 124v2m7-6v10m7-13v16m7-23v30m7-23v16m7-12v8m7-11v14m7-18v22m7-14v6m7-4v2m7-8v14m7-22v30m7-24v18m7-14v10m7-13v16m7-13v10m7-6v2m7-4v6" stroke="#b46124" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+    <path d="M60 254 85 167q3-11 16-11h264q16 0 12 15l-27 95q-3 11-16 11H80q-27 0-20-23Z" fill="#238579" stroke="#115e55" stroke-width="2"/>
+    <path d="M108 185h64m-68 13h39" stroke="#a3d9c6" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="319" cy="250" r="43" fill="#f7ce80" stroke="#f8faf6" stroke-width="6"/>
+    <path d="m301 250 12 12 24-25" stroke="#174f4c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+</section>
+<ol class="steps" aria-label="归档过程">
+  <li><h2><span>01</span>读取转写稿</h2><p>从已授权的腾讯会议账号获取新增转写，保留时间戳和发言人标记。</p></li>
+  <li><h2><span>02</span>按会议日期归档</h2><p>将文字稿整理为 Markdown 文件，按会议所在月份存入指定目录。</p></li>
+  <li><h2><span>03</span>检查是否遗漏</h2><p>比对本地归档记录与云端文件名，跳过重复项，并提示缺失的文件。</p></li>
+</ol>
+<p class="note"><strong>授权与访问</strong>　这是个人使用的桌面脚本。Google 授权由本地脚本发起，用于访问云端硬盘并在后台同步。本站仅提供使用说明与隐私政策，无需登录，也不展示会议记录。你可以随时在 <a href="https://myaccount.google.com/connections">Google 账号</a>中撤销授权。</p>
